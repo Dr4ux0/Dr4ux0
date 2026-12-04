@@ -1,4 +1,4 @@
-<h1 align="center">👋 Olá, sou Roberio</h1>
+<h1 align="center">👋 Olá</h1>
 
 <p align="center">
   Estudante de <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong>,
